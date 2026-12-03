@@ -1,0 +1,53 @@
+{
+  "verified_at": "2026-12-03T06:46:36.150Z",
+  "base": "http://127.0.0.1:5093",
+  "results": [
+    {
+      "viewport": "desktop",
+      "view": "chat",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "desktop",
+      "view": "assignments",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "desktop",
+      "view": "tasks",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "desktop",
+      "view": "traces",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "mobile",
+      "view": "chat",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "mobile",
+      "view": "assignments",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "mobile",
+      "view": "tasks",
+      "noPageOverflow": true
+    },
+    {
+      "viewport": "mobile",
+      "view": "traces",
+      "noPageOverflow": true
+    }
+  ],
+  "pageErrors": [],
+  "flows": [
+    "navigation",
+    "task_priority_filter",
+    "unconfigured_model_truthful_error"
+  ],
+  "scope": "Actual browser, no API key configured. Not a real-model success demonstration."
+}

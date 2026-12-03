@@ -1,0 +1,10 @@
+{
+  "verified_at": "2026-12-03T06:51:07.163505+00:00",
+  "python": "3.12.13",
+  "tests": 84,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit_code": 0,
+  "scope": "Local unit, real SQLite, Flask and mocked HTTP contract tests; NOT real-model Appendix C pass rate."
+}

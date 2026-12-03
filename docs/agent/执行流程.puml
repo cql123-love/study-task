@@ -1,0 +1,50 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Microsoft YaHei
+skinparam shadowing false
+skinparam activityBackgroundColor #F4F8F5
+skinparam activityBorderColor #48816A
+title StudyAgent：真实工具与确认写入流程
+start
+:用户自然语言请求;
+:校验会话、CSRF、限流;
+if (用户拒绝当前草稿?) then (是)
+  :取消草稿，不调用模型;\n返回未创建待办;
+  stop
+endif
+if (明确确认当前草稿?) then (是)
+  :校验归属、时效、状态;\n授权精确参数快照;
+else (否)
+  :撤销旧草稿或处理拒绝;
+endif
+if (模型密钥已配置?) then (是)
+  :加入教学时钟与完整多轮上下文;
+  repeat
+    :真实调用云端模型;
+    if (请求工具?) then (是)
+      :白名单与JSON Schema校验;
+      if (create_task?) then (是)
+        if (本轮带服务端确认?) then (是)
+          if (精确参数授权有效?) then (是)
+            :事务写入真实SQLite;\n唯一键防重复，返回真实ID;
+          else (否)
+            :拒绝写入，返回失败;
+          endif
+        else (否)
+          :仅生成待确认草稿;\n不写任务表;
+        endif
+      else (查询)
+        :真实读取作业或当前访客待办;
+      endif
+      :记录输入、结果、状态、时间与耗时;\n工具结果交回模型;
+    else (否)
+      :整理回复与实际回执;
+    endif
+  repeat while (仍需工具且未超6轮/90秒?) is (是)
+  :消费已用授权，保存完整历史;
+  :返回中文答复、计划与可导出轨迹;
+else (否)
+  :明确提示未配置;\n不运行模拟模型兜底;
+endif
+stop
+@enduml

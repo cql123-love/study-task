@@ -1,0 +1,16 @@
+{
+  "reference_date": "2026-11-06",
+  "source": "根据指导书附录C整理的教学样例，非教师另发的统一数据库",
+  "assumptions": "estimated_minutes为演示估计，不是指导书给定工时；每日可用时长须由用户提供。",
+  "assignments": [
+    {"id": 1, "title": "链表实验报告", "course": "数据结构", "due_at": "2026-11-09T23:59", "status": "未完成", "description": "完成链表实现、运行结果和实验分析。", "estimated_minutes": 60},
+    {"id": 2, "title": "SQL综合练习", "course": "数据库原理", "due_at": "2026-11-11T23:59", "status": "未完成", "description": "完成查询、连接与聚合练习。", "estimated_minutes": 90},
+    {"id": 3, "title": "用例建模作业", "course": "软件工程", "due_at": "2026-11-13T23:59", "status": "未完成", "description": "整理用例说明、主流程与异常流程。", "estimated_minutes": 90},
+    {"id": 4, "title": "进程调度实验", "course": "操作系统", "due_at": "2026-11-20T23:59", "status": "已提交", "description": "已提交，不再安排重复工作。", "estimated_minutes": 90}
+  ],
+  "tasks": [
+    {"title": "检查链表边界用例", "course": "数据结构", "due_at": "2026-11-08T18:00", "priority": "高", "status": "待完成"},
+    {"title": "整理SQL课堂笔记", "course": "数据库原理", "due_at": "2026-11-10T18:00", "priority": "中", "status": "进行中"},
+    {"title": "提交进程调度报告", "course": "操作系统", "due_at": "2026-11-05T18:00", "priority": "中", "status": "已完成"}
+  ]
+}

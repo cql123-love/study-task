@@ -5,3 +5,11 @@ venv/
 studytask.db
 .pytest_cache/
 server.log
+.venv/
+instance/
+*.db
+*.db-shm
+*.db-wal
+.env.*
+!.env.example
+*.log
